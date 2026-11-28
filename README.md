@@ -6,9 +6,13 @@
 
 Typed JSON values and checked application decoders for Pooka.
 
+## Installation
+
 ```sh
 pooka add pooka_json
 ```
+
+## Usage
 
 ```pooka
 module main
